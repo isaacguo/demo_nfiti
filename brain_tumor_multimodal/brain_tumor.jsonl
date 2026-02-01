@@ -1,0 +1,1 @@
+{"image": "demo/brain_tumor_multimodal/train_00160.nii.gz", "label": ["tumor"], "modality": "mri", "dataset": "BrainTumorMultimodal"}
